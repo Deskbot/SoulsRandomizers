@@ -173,7 +173,7 @@ namespace RandomizerCommon
                     PARAM.Row mat = game.Params["EquipMtrlSetParam"][(int)item["materialSetId"].Value];
                     if (mat != null && (int)mat["materialId01"].Value == 1200)
                     {
-                        AddMulti(colCosts, slot.Col, (int)(sbyte)mat["ItemNum01"].Value);
+                        AddMulti(colCosts, slot.Col, (int)(sbyte)mat["itemNum01"].Value);
                     }
                 }
                 foreach (KeyValuePair<int, int> transfer in skillMapping.OrderBy(k => k.Key))

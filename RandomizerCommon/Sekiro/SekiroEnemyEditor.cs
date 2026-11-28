@@ -365,7 +365,7 @@ namespace RandomizerCommon
             // Most minibosses in earlier spots are manageable, but, Sakura Bull is a bit too tanky. Bring it down to Blazing Bull level if scaling is not otherwise enabled
             if (!opt["scale"] && mapping.GetTargets(2500570, out List<uint> sakuraTarget) && enemies[sakuraTarget[0]].HasTag("early"))
             {
-                Params["NpcParam"][13800000]["Hp"].Value = 2232;
+                Params["NpcParam"][13800000]["hp"].Value = 2232;
             }
 
             // Can look into adding purple speffect/material for corrupted monk, if we can find it
