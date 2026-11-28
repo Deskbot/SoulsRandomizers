@@ -1,0 +1,10 @@
+<Project>
+  <!--
+    Placed at /src in the build container, above all the cloned repositories, so MSBuild imports it
+    into every project. yet-another-tab-control is an old-style .NET Framework 4.6.1 project, and
+    Linux has no .NET Framework reference assemblies installed; this NuGet package supplies them.
+  -->
+  <ItemGroup Condition="$(TargetFrameworkVersion.StartsWith('v4'))">
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+</Project>
