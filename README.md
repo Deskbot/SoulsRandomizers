@@ -7,6 +7,21 @@ fun and/or challenging ways of replaying them. Find the mod releases on Nexus Mo
 - DS3: https://www.nexusmods.com/darksouls3/mods/361
 - Sekiro: https://www.nexusmods.com/sekiro/mods/543
 
+## Building Sekiro Randomizer with Docker
+
+To build without installing .NET or the source dependencies on your machine, you only need Docker:
+
+```sh
+docker/sekiro/build.sh                 # first run downloads the SDK image and dependencies
+docker/sekiro/build.sh --refresh-deps  # re-fetch SoulsIds, SoulsFormatsNEXT and yet-another-tab-control
+```
+
+The result is `build/sekiro/randomizer`. It replaces the `randomizer` folder in your Sekiro install. Copy across
+`oo2core_6_win64.dll` from the Sekiro folder, plus any `sfx` or `chr` folders you added for the release.
+The randomizer is a Windows app, so on Linux run it with Wine, from inside the `randomizer` folder.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for building with a local .NET toolchain instead.
+
 ## Licensing and contributions
 
 SoulsRandomizers is published under a [source-available license](LICENSE.md) which
