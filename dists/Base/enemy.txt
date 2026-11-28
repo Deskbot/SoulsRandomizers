@@ -29,6 +29,7 @@ Categories:
   - Long-arm Centipede Sen'un
 - Name: Chained Ogre
 - Name: Corrupted Monk
+# Crickets are Class: None so they are never randomized. The category is kept so that existing presets naming it still load.
 - Name: Cricket
   Partition:
   - Aggressive Cricket
@@ -4135,132 +4136,109 @@ Enemies:
   Name: c1211_0001
   DebugText: m13_00_00_00 - c1211_0001 - npc 12111000 - think 12111000 - id 1300211 - Cricket
   Events: Set SpEffect; Change Character Patrol Behavior; Request Character AI Re-plan; Set Character Home; Clear SpEffect
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300212
   Name: c1211_0002
   DebugText: m13_00_00_00 - c1211_0002 - npc 12111001 - think 12111001 - id 1300212 - Cricket
   Events: Change Character Patrol Behavior; IF Character AI State; Request Character AI Re-plan; Set SpEffect; Set Character Home; Clear SpEffect
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 1300215
   Name: c1211_0005
   DebugText: m13_00_00_00 - c1211_0005 - npc 12111000 - think 12111000 - id 1300215 - Cricket
   Events: Set SpEffect; Change Character Patrol Behavior; Request Character AI Re-plan; Set Character Home; Clear SpEffect
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300216
   Name: c1211_0006
   DebugText: m13_00_00_00 - c1211_0006 - npc 12111000 - think 12111000 - id 1300216 - Cricket
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300217
   Name: c1211_0007
   DebugText: m13_00_00_00 - c1211_0007 - npc 12111001 - think 12111001 - id 1300217 - Cricket
   Events: Set SpEffect; Change Character Patrol Behavior; Request Character AI Re-plan; Set Character Home; Clear SpEffect
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 1300218
   Name: c1211_0008
   DebugText: m13_00_00_00 - c1211_0008 - npc 12111000 - think 12111000 - id 1300218 - Cricket
   Events: Set SpEffect; Change Character Patrol Behavior; Request Character AI Re-plan; Set Character Home; Clear SpEffect
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300219
   Name: c1211_0009
   DebugText: m13_00_00_00 - c1211_0009 - npc 12111000 - think 12111000 - id 1300219 - Cricket
   Events: Set SpEffect; Change Character Patrol Behavior; Request Character AI Re-plan; Set Character Home; Clear SpEffect
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300220
   Name: c1211_0010
   DebugText: m13_00_00_00 - c1211_0010 - npc 12111000 - think 12111000 - id 1300220 - Cricket
   Events: Set SpEffect; Change Character Patrol Behavior; Request Character AI Re-plan; Set Character Home; Clear SpEffect
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300222
   Name: c1211_0012
   DebugText: m13_00_00_00 - c1211_0012 - npc 12111000 - think 12111000 - id 1300222 - Cricket
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300239
   Name: c1211_0013
   DebugText: m13_00_00_00 - c1211_0013 - npc 12111000 - think 12111000 - id 1300239 - Cricket
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300223
   Name: c1211_0014
   DebugText: m13_00_00_00 - c1211_0014 - npc 12111000 - think 12111000 - id 1300223 - Cricket
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300224
   Name: c1211_0015
   DebugText: m13_00_00_00 - c1211_0015 - npc 12111000 - think 12111000 - id 1300224 - Cricket
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300225
   Name: c1211_0016
   DebugText: m13_00_00_00 - c1211_0016 - npc 12111000 - think 12111000 - id 1300225 - Cricket
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300226
   Name: c1211_0017
   DebugText: m13_00_00_00 - c1211_0017 - npc 12111000 - think 12111000 - id 1300226 - Cricket
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300228
   Name: c1211_0019
   DebugText: m13_00_00_00 - c1211_0019 - npc 12111000 - think 12111000 - id 1300228 - Cricket
   Events: Force Animation Playback; Set Character AI State; IF Damage Type; IF Character Posture Ratio; IF Character Has SpEffect; IF Character Backread Status
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300229
   Name: c1211_0020
   DebugText: m13_00_00_00 - c1211_0020 - npc 12111000 - think 12111000 - id 1300229 - Cricket
   Events: Force Animation Playback; Set Character AI State; IF Damage Type; IF Character Posture Ratio; IF Character Has SpEffect; IF Character Backread Status
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300230
   Name: c1211_0021
   DebugText: m13_00_00_00 - c1211_0021 - npc 12111000 - think 12111000 - id 1300230 - Cricket
   Events: Force Animation Playback; Set Character AI State; IF Damage Type; IF Character Posture Ratio; IF Character Has SpEffect; IF Character Backread Status
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300233
   Name: c1211_0024
   DebugText: m13_00_00_00 - c1211_0024 - npc 12111000 - think 12111000 - id 1300233 - Cricket
   Events: Force Animation Playback; Set Character AI State; IF Damage Type; IF Character Posture Ratio; IF Character Has SpEffect; IF Character Backread Status
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300234
   Name: c1211_0025
   DebugText: m13_00_00_00 - c1211_0025 - npc 12111000 - think 12111000 - id 1300234 - Cricket
   Events: Force Animation Playback; Set Character AI State; IF Damage Type; IF Character Posture Ratio; IF Character Has SpEffect; IF Character Backread Status
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300235
   Name: c1211_0026
   DebugText: m13_00_00_00 - c1211_0026 - npc 12111000 - think 12111000 - id 1300235 - Cricket
   Events: Force Animation Playback; Set Character AI State; IF Damage Type; IF Character Posture Ratio; IF Character Has SpEffect; IF Character Backread Status
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300236
   Name: c1211_0027
   DebugText: m13_00_00_00 - c1211_0027 - npc 12111000 - think 12111000 - id 1300236 - Cricket
   Events: Force Animation Playback; Set Character AI State; IF Damage Type; IF Character Posture Ratio; IF Character Has SpEffect; IF Character Backread Status
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300240
   Name: c1211_0029
   DebugText: m13_00_00_00 - c1211_0029 - npc 12111000 - think 12111000 - id 1300240 - Cricket
-  Class: Basic
-  Category: Aggressive
+  Class: None
 - ID: 1300238
   Name: c1211_0030
   DebugText: m13_00_00_00 - c1211_0030 - npc 12111001 - think 12111001 - id 1300238 - Cricket
   Events: Set SpEffect; Change Character Patrol Behavior; Request Character AI Re-plan; Set Character Home; Clear SpEffect
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 1300380
   Name: c1320_0000
   DebugText: m13_00_00_00 - c1320_0000 - npc 13206010 - think 13200010 - id 1300380 - Treasure Carp
@@ -6846,179 +6824,148 @@ Enemies:
   Name: c1211_0000
   DebugText: m20_00_00_00 - c1211_0000 - npc 12110000 - think 12110000 - id 2000280 - Cricket
   Events: IF Character Dead/Alive; Set Character Gravity; Set Character MapHit; Force Animation Playback; IF Character Backread Status; IF Character Has SpEffect; IF Character AI State; IF Damage Type; IF Character Posture Ratio; GOTO IF Character Has SpEffect; Force Character Target
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000296
   Name: c1211_0001
   DebugText: m20_00_00_00 - c1211_0001 - npc 12110000 - think 12110000 - id 2000296 - Cricket
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000293
   Name: c1211_0002
   DebugText: m20_00_00_00 - c1211_0002 - npc 12110000 - think 12110000 - id 2000293 - Cricket
   Events: IF Character Dead/Alive; IF Character Has SpEffect; Set SpEffect; Request Character AI Command; Force Animation Playback; Set Character AI State; Warp Character and Set Floor; Set Character Event Target; Clear SpEffect; Request Character AI Re-plan
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000294
   Name: c1211_0003
   DebugText: m20_00_00_00 - c1211_0003 - npc 12110000 - think 12110000 - id 2000294 - Cricket
   Events: IF Character Dead/Alive; IF Character Has SpEffect; Set SpEffect; Request Character AI Command; Force Animation Playback; Set Character AI State; Warp Character and Set Floor; Set Character Event Target; Clear SpEffect; Request Character AI Re-plan
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000295
   Name: c1211_0004
   DebugText: m20_00_00_00 - c1211_0004 - npc 12110000 - think 12110000 - id 2000295 - Cricket
   Events: IF Character Dead/Alive; IF Character Has SpEffect; Set SpEffect; Request Character AI Command; Force Animation Playback; Set Character AI State; Warp Character and Set Floor; Set Character Event Target; Clear SpEffect; Request Character AI Re-plan
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000281
   Name: c1211_0005
   DebugText: m20_00_00_00 - c1211_0005 - npc 12110001 - think 12110000 - id 2000281 - Cricket
   Events: IF Character Dead/Alive; IF Character Has SpEffect; Set SpEffect; Request Character AI Command; Force Animation Playback; Set Character AI State; Warp Character and Set Floor; Set Character Event Target; Clear SpEffect; Request Character AI Re-plan
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000282
   Name: c1211_0006
   DebugText: m20_00_00_00 - c1211_0006 - npc 12110001 - think 12110000 - id 2000282 - Cricket
   Events: IF Character Dead/Alive; IF Character Has SpEffect; Set SpEffect; Request Character AI Command; Force Animation Playback; Set Character AI State; Warp Character and Set Floor; Set Character Event Target; Clear SpEffect; Request Character AI Re-plan
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000283
   Name: c1211_0007
   DebugText: m20_00_00_00 - c1211_0007 - npc 12110001 - think 12110000 - id 2000283 - Cricket
   Events: IF Character Dead/Alive; IF Character Has SpEffect; Set SpEffect; Request Character AI Command; Force Animation Playback; Set Character AI State; Warp Character and Set Floor; Set Character Event Target; Clear SpEffect; Request Character AI Re-plan
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000284
   Name: c1211_0008
   DebugText: m20_00_00_00 - c1211_0008 - npc 12110001 - think 12110000 - id 2000284 - Cricket
   Events: IF Character Dead/Alive; IF Character Has SpEffect; Set SpEffect; Request Character AI Command; Force Animation Playback; Set Character AI State; Warp Character and Set Floor; Set Character Event Target; Clear SpEffect; Request Character AI Re-plan
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000285
   Name: c1211_0009
   DebugText: m20_00_00_00 - c1211_0009 - npc 12110001 - think 12110000 - id 2000285 - Cricket
   Events: IF Character Dead/Alive; IF Character Has SpEffect; Set SpEffect; Request Character AI Command; Force Animation Playback; Set Character AI State; Warp Character and Set Floor; Set Character Event Target; Clear SpEffect; Request Character AI Re-plan
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000286
   Name: c1211_0010
   DebugText: m20_00_00_00 - c1211_0010 - npc 12110001 - think 12110000 - id 2000286 - Cricket
   Events: IF Character Dead/Alive; IF Character Has SpEffect; Set SpEffect; Request Character AI Command; Force Animation Playback; Set Character AI State; Warp Character and Set Floor; Set Character Event Target; Clear SpEffect; Request Character AI Re-plan
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000287
   Name: c1211_0011
   DebugText: m20_00_00_00 - c1211_0011 - npc 12110001 - think 12110000 - id 2000287 - Cricket
   Events: IF Character Dead/Alive; IF Character Has SpEffect; Set SpEffect; Request Character AI Command; Force Animation Playback; Set Character AI State; Warp Character and Set Floor; Set Character Event Target; Clear SpEffect; Request Character AI Re-plan
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000288
   Name: c1211_0012
   DebugText: m20_00_00_00 - c1211_0012 - npc 12110001 - think 12110000 - id 2000288 - Cricket
   Events: IF Character Dead/Alive; IF Character Has SpEffect; Set SpEffect; Request Character AI Command; Force Animation Playback; Set Character AI State; Warp Character and Set Floor; Set Character Event Target; Clear SpEffect; Request Character AI Re-plan
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000289
   Name: c1211_0013
   DebugText: m20_00_00_00 - c1211_0013 - npc 12110001 - think 12110000 - id 2000289 - Cricket
   Events: IF Character Dead/Alive; IF Character Has SpEffect; Set SpEffect; Request Character AI Command; Force Animation Playback; Set Character AI State; Warp Character and Set Floor; Set Character Event Target; Clear SpEffect; Request Character AI Re-plan
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000290
   Name: c1211_0014
   DebugText: m20_00_00_00 - c1211_0014 - npc 12110001 - think 12110000 - id 2000290 - Cricket
   Events: IF Character Dead/Alive; IF Character Has SpEffect; Set SpEffect; Request Character AI Command; Force Animation Playback; Set Character AI State; Warp Character and Set Floor; Set Character Event Target; Clear SpEffect; Request Character AI Re-plan
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000291
   Name: c1211_0015
   DebugText: m20_00_00_00 - c1211_0015 - npc 12110001 - think 12110000 - id 2000291 - Cricket
   Events: IF Character Dead/Alive; IF Character Has SpEffect; Set SpEffect; Request Character AI Command; Force Animation Playback; Set Character AI State; Warp Character and Set Floor; Set Character Event Target; Clear SpEffect; Request Character AI Re-plan
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000292
   Name: c1211_0016
   DebugText: m20_00_00_00 - c1211_0016 - npc 12110001 - think 12110000 - id 2000292 - Cricket
   Events: IF Character Dead/Alive; IF Character Has SpEffect; Set SpEffect; Request Character AI Command; Force Animation Playback; Set Character AI State; Warp Character and Set Floor; Set Character Event Target; Clear SpEffect; Request Character AI Re-plan
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000297
   Name: c1211_0017
   DebugText: m20_00_00_00 - c1211_0017 - npc 12110000 - think 12110000 - id 2000297 - Cricket
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000298
   Name: c1211_0018
   DebugText: m20_00_00_00 - c1211_0018 - npc 12110000 - think 12110000 - id 2000298 - Cricket
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000299
   Name: c1211_0019
   DebugText: m20_00_00_00 - c1211_0019 - npc 12110000 - think 12110000 - id 2000299 - Cricket
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000213
   Name: c1211_0020
   DebugText: m20_00_00_00 - c1211_0020 - npc 12110000 - think 12110000 - id 2000213 - Cricket
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000214
   Name: c1211_0021
   DebugText: m20_00_00_00 - c1211_0021 - npc 12110000 - think 12110000 - id 2000214 - Cricket
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000215
   Name: c1211_0022
   DebugText: m20_00_00_00 - c1211_0022 - npc 12110000 - think 12110000 - id 2000215 - Cricket
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000212
   Name: c1211_0023
   DebugText: m20_00_00_00 - c1211_0023 - npc 12110000 - think 12110000 - id 2000212 - Cricket
   Events: Set Character Gravity; Set Character MapHit; Force Animation Playback; IF Entity In/Outside Radius Of Entity; IF Character Backread Status; IF Character Has SpEffect; IF Character AI State; IF Damage Type; IF Character Posture Ratio; SKIP IF Character Has SpEffect; GOTO IF Character Has SpEffect; Force Character Target
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000216
   Name: c1211_0025
   DebugText: m20_00_00_00 - c1211_0025 - npc 12110000 - think 12110000 - id 2000216 - Cricket
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000217
   Name: c1211_0026
   DebugText: m20_00_00_00 - c1211_0026 - npc 12110000 - think 12110000 - id 2000217 - Cricket
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000210
   Name: c1211_0027
   DebugText: m20_00_00_00 - c1211_0027 - npc 12110000 - think 12110000 - id 2000210 - Cricket
   Events: Set Character Gravity; Set Character MapHit; Force Animation Playback; IF Entity In/Outside Radius Of Entity; IF Character Backread Status; IF Character Has SpEffect; IF Character AI State; IF Damage Type; IF Character Posture Ratio; SKIP IF Character Has SpEffect; GOTO IF Character Has SpEffect; Force Character Target
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000211
   Name: c1211_0029
   DebugText: m20_00_00_00 - c1211_0029 - npc 12110000 - think 12110000 - id 2000211 - Cricket
   Events: Set Character Gravity; Set Character MapHit; Force Animation Playback; IF Entity In/Outside Radius Of Entity; IF Character Backread Status; IF Character Has SpEffect; IF Character AI State; IF Damage Type; IF Character Posture Ratio; SKIP IF Character Has SpEffect; GOTO IF Character Has SpEffect; Force Character Target
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000634
   Name: c1211_0030
   DebugText: m20_00_00_00 - c1211_0030 - npc 12110000 - think 12110000 - id 2000634 - Cricket
   Events: IF Character Dead/Alive; IF Character Has SpEffect; Set SpEffect; Request Character AI Command; Force Animation Playback; Set Character AI State; Warp Character and Set Floor; Set Character Event Target; Clear SpEffect; Request Character AI Re-plan
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000635
   Name: c1211_0031
   DebugText: m20_00_00_00 - c1211_0031 - npc 12110000 - think 12110000 - id 2000635 - Cricket
   Events: IF Character Dead/Alive; IF Character Has SpEffect; Set SpEffect; Request Character AI Command; Force Animation Playback; Set Character AI State; Warp Character and Set Floor; Set Character Event Target; Clear SpEffect; Request Character AI Re-plan
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000636
   Name: c1211_0032
   DebugText: m20_00_00_00 - c1211_0032 - npc 12110000 - think 12110000 - id 2000636 - Cricket
   Events: IF Character Dead/Alive; IF Character Has SpEffect; Set SpEffect; Request Character AI Command; Force Animation Playback; Set Character AI State; Warp Character and Set Floor; Set Character Event Target; Clear SpEffect; Request Character AI Re-plan
-  Class: Basic
-  Category: Passive
+  Class: None
 - ID: 2000450
   Name: c1220_0000
   DebugText: m20_00_00_00 - c1220_0000 - npc 12200010 - think 12200000 - id 2000450 - Seeker
