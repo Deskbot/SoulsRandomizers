@@ -35,6 +35,7 @@
             this.dlc2L = new System.Windows.Forms.Label();
             this.dlc1L = new System.Windows.Forms.Label();
             this.enemies = new System.Windows.Forms.CheckBox();
+            this.norandom_crickets = new System.Windows.Forms.CheckBox();
             this.headlessmove = new System.Windows.Forms.CheckBox();
             this.minibosses = new System.Windows.Forms.CheckBox();
             this.bosses = new System.Windows.Forms.CheckBox();
@@ -134,6 +135,7 @@
             this.groupBox1.Controls.Add(this.dlc2L);
             this.groupBox1.Controls.Add(this.dlc1L);
             this.groupBox1.Controls.Add(this.enemies);
+            this.groupBox1.Controls.Add(this.norandom_crickets);
             this.groupBox1.Controls.Add(this.headlessmove);
             this.groupBox1.Controls.Add(this.minibosses);
             this.groupBox1.Controls.Add(this.bosses);
@@ -196,6 +198,17 @@
             this.enemies.Text = "Randomize regular enemies";
             this.enemies.UseVisualStyleBackColor = true;
             this.enemies.CheckedChanged += new System.EventHandler(this.option_CheckedChanged);
+            // 
+            // norandom_crickets
+            // 
+            this.norandom_crickets.AutoSize = true;
+            this.norandom_crickets.Location = new System.Drawing.Point(208, 138);
+            this.norandom_crickets.Name = "norandom_crickets";
+            this.norandom_crickets.Size = new System.Drawing.Size(190, 20);
+            this.norandom_crickets.TabIndex = 7;
+            this.norandom_crickets.Text = "Don\'t randomize crickets";
+            this.norandom_crickets.UseVisualStyleBackColor = true;
+            this.norandom_crickets.CheckedChanged += new System.EventHandler(this.option_CheckedChanged);
             // 
             // headlessmove
             // 
@@ -1158,6 +1171,7 @@
 
         private System.Windows.Forms.GroupBox groupBox1;
         private System.Windows.Forms.CheckBox enemies;
+        private System.Windows.Forms.CheckBox norandom_crickets;
         private System.Windows.Forms.CheckBox headlessmove;
         private System.Windows.Forms.CheckBox minibosses;
         private System.Windows.Forms.CheckBox bosses;
