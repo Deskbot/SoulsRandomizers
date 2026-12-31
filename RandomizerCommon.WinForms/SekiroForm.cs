@@ -336,6 +336,8 @@ namespace RandomizerCommon
             // When these become available, keep their current state, so that loading an options string doesn't untick them
             // Crickets are regular enemies, so this has no effect unless those are randomized
             setCheck(norandom_crickets, options["enemy"] && options["enemies"], norandom_crickets.Checked, false, null);
+            // Old Dragons are only replaced when both bosses and regular enemies are randomized
+            setCheck(norandom_olddragons, options["enemy"] && options["bosses"] && options["enemies"], norandom_olddragons.Checked, false, null);
 
             // Manage enemy/item/skill interaction separately
             bool enemyItemEligible = options["enemy"] && options["item"] && !options["norandom_skills"] && options["skillprogression"];
