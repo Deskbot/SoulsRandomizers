@@ -333,6 +333,9 @@ namespace RandomizerCommon
             setCheck(splitskills, !options["norandom_skills"], false, false, "item");
             setCheck(headlessignore, !(options["enemy"] && options["headlessmove"]), true /* ? */, false, "item");
             setCheck(phasebuff, options["phases"], true, false, "enemy");
+            // When these become available, keep their current state, so that loading an options string doesn't untick them
+            // Crickets are regular enemies, so this has no effect unless those are randomized
+            setCheck(norandom_crickets, options["enemy"] && options["enemies"], norandom_crickets.Checked, false, null);
 
             // Manage enemy/item/skill interaction separately
             bool enemyItemEligible = options["enemy"] && options["item"] && !options["norandom_skills"] && options["skillprogression"];
