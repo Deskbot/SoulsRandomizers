@@ -1237,8 +1237,9 @@ namespace RandomizerCommon
             // Special pass for Old Dragons, and the final mutation to EnemyInfo.
             // This is here because the # to replace currently depends on the distribution of enemies, especially for more aggressive presets.
             // This is the first time the enemy seed is used.
+            // If norandom_olddragons is set, none are replaced, and the first phase of Divine Dragon is the same as in the base game.
             int randomOldDragons = 0;
-            if (game.Sekiro && opt["bosses"] && opt["enemies"])
+            if (game.Sekiro && opt["bosses"] && opt["enemies"] && !opt["norandom_olddragons"])
             {
                 SortedSet<uint> unpreferred = ann.GetGroup("nodragon");
                 List<uint> eligibleForDragons = preset?.Basic == null && preset?.Add == null
