@@ -42,6 +42,7 @@
             this.racemode = new System.Windows.Forms.RadioButton();
             this.norandom = new System.Windows.Forms.RadioButton();
             this.norandom_crickets = new System.Windows.Forms.CheckBox();
+            this.norandom_olddragons = new System.Windows.Forms.CheckBox();
             this.defaultA = new System.Windows.Forms.RadioButton();
             this.groupBox3 = new System.Windows.Forms.GroupBox();
             this.label13 = new System.Windows.Forms.Label();
@@ -139,6 +140,7 @@
             this.groupBox1.Controls.Add(this.minibosses);
             this.groupBox1.Controls.Add(this.bosses);
             this.groupBox1.Controls.Add(this.norandom_crickets);
+            this.groupBox1.Controls.Add(this.norandom_olddragons);
             this.groupBox1.Location = new System.Drawing.Point(5, 24);
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.Size = new System.Drawing.Size(411, 202);
@@ -282,6 +284,17 @@
             this.norandom_crickets.Text = "Not including crickets";
             this.norandom_crickets.UseVisualStyleBackColor = true;
             this.norandom_crickets.CheckedChanged += new System.EventHandler(this.option_CheckedChanged);
+            // 
+            // norandom_olddragons
+            // 
+            this.norandom_olddragons.AutoSize = true;
+            this.norandom_olddragons.Location = new System.Drawing.Point(185, 176);
+            this.norandom_olddragons.Name = "norandom_olddragons";
+            this.norandom_olddragons.Size = new System.Drawing.Size(186, 20);
+            this.norandom_olddragons.TabIndex = 8;
+            this.norandom_olddragons.Text = "Not including Old Dragons";
+            this.norandom_olddragons.UseVisualStyleBackColor = true;
+            this.norandom_olddragons.CheckedChanged += new System.EventHandler(this.option_CheckedChanged);
             // 
             // defaultA
             // 
@@ -1182,6 +1195,7 @@
         private System.Windows.Forms.RadioButton racemode;
         private System.Windows.Forms.RadioButton norandom;
         private System.Windows.Forms.CheckBox norandom_crickets;
+        private System.Windows.Forms.CheckBox norandom_olddragons;
         private System.Windows.Forms.RadioButton defaultA;
         private System.Windows.Forms.GroupBox groupBox3;
         private System.Windows.Forms.Label soulsprogressionL;

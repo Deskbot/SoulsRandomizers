@@ -335,6 +335,8 @@ namespace RandomizerCommon
             setCheck(phasebuff, options["phases"], true, false, "enemy");
             // Crickets are only be replaced when regular enemies are randomized.
             setCheck(norandom_crickets, options["enemy"] && options["enemies"], norandom_crickets.Checked, false, null);
+            // Old Dragons are only replaced when both bosses and regular enemies are randomized
+            setCheck(norandom_olddragons, options["enemy"] && options["bosses"] && options["enemies"], norandom_olddragons.Checked, false, null);
 
             // Manage enemy/item/skill interaction separately
             bool enemyItemEligible = options["enemy"] && options["item"] && !options["norandom_skills"] && options["skillprogression"];

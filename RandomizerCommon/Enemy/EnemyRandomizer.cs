@@ -1243,7 +1243,7 @@ namespace RandomizerCommon
             // This is here because the # to replace currently depends on the distribution of enemies, especially for more aggressive presets.
             // This is the first time the enemy seed is used.
             int randomOldDragons = 0;
-            if (game.Sekiro && opt["bosses"] && opt["enemies"])
+            if (game.Sekiro && opt["bosses"] && opt["enemies"] && !opt["norandom_olddragons"])
             {
                 SortedSet<uint> unpreferred = ann.GetGroup("nodragon");
                 List<uint> eligibleForDragons = preset?.Basic == null && preset?.Add == null
@@ -2353,7 +2353,7 @@ namespace RandomizerCommon
                 else if (siloType == EnemyClass.Basic)
                 {
                     // TODO: This shouldn't print out the silos one after another
-                    if (!game.Sekiro) 
+                    if (!game.Sekiro)
                     {
                         printSilos.Add(EnemyClass.HostileNPC);
                     }
@@ -4961,7 +4961,7 @@ namespace RandomizerCommon
             Dictionary<int, int> copyphaseNewMusicFlags = new();
             if (anyDupeEnabled)
             {
-                // Dictionary from event key to (copy event or not), for preprocessing entire event 
+                // Dictionary from event key to (copy event or not), for preprocessing entire event
                 Dictionary<EventKey, bool> preDupeEvents = new();
 
                 // Hacky dictionary just by id. Used for DupeEvents.
@@ -9898,7 +9898,7 @@ namespace RandomizerCommon
             public static RegionTarget Gen(uint id) => new RegionTarget { Generator = id };
             public static RegionTarget Dist(int id) => new RegionTarget { Distance = id };
         }
-        
+
         // TODO: Add some state across multiple silos to improve enemy uniqueness. Making it ridiculously complicated
         public class RandomSources
         {
