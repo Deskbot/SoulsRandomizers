@@ -39,6 +39,7 @@
             this.headlessmove = new System.Windows.Forms.CheckBox();
             this.minibosses = new System.Windows.Forms.CheckBox();
             this.bosses = new System.Windows.Forms.CheckBox();
+            this.norandom_olddragons = new System.Windows.Forms.CheckBox();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.racemode = new System.Windows.Forms.RadioButton();
             this.norandom = new System.Windows.Forms.RadioButton();
@@ -139,6 +140,7 @@
             this.groupBox1.Controls.Add(this.headlessmove);
             this.groupBox1.Controls.Add(this.minibosses);
             this.groupBox1.Controls.Add(this.bosses);
+            this.groupBox1.Controls.Add(this.norandom_olddragons);
             this.groupBox1.Location = new System.Drawing.Point(5, 24);
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.Size = new System.Drawing.Size(411, 188);
@@ -246,6 +248,17 @@
             this.bosses.Text = "Randomize bosses";
             this.bosses.UseVisualStyleBackColor = true;
             this.bosses.CheckedChanged += new System.EventHandler(this.option_CheckedChanged);
+            // 
+            // norandom_olddragons
+            // 
+            this.norandom_olddragons.AutoSize = true;
+            this.norandom_olddragons.Location = new System.Drawing.Point(190, 21);
+            this.norandom_olddragons.Name = "norandom_olddragons";
+            this.norandom_olddragons.Size = new System.Drawing.Size(208, 20);
+            this.norandom_olddragons.TabIndex = 8;
+            this.norandom_olddragons.Text = "Don\'t randomize Old Dragons";
+            this.norandom_olddragons.UseVisualStyleBackColor = true;
+            this.norandom_olddragons.CheckedChanged += new System.EventHandler(this.option_CheckedChanged);
             // 
             // groupBox2
             // 
@@ -1175,6 +1188,7 @@
         private System.Windows.Forms.CheckBox headlessmove;
         private System.Windows.Forms.CheckBox minibosses;
         private System.Windows.Forms.CheckBox bosses;
+        private System.Windows.Forms.CheckBox norandom_olddragons;
         private System.Windows.Forms.Label dlc1L;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label3;
