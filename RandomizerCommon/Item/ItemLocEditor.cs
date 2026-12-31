@@ -126,6 +126,62 @@ namespace RandomizerCommon
             return chances;
         }
 
+        /// <summary>
+        /// Works out an item's drop table averaged over every repeatable enemy drop of it in the base game.
+        /// Returns a map from quantity to chance. The chances add up to the item's overall drop rate per
+        /// enemy killed, so they can never go over 100%.
+        /// </summary>
+        /// <remarks>
+        /// <see cref="GetDropChances"/> uses the rates of one enemy type only, and keeps the lowest chance
+        /// for each quantity separately. When one enemy type has several drop tables with different
+        /// quantities, adding those minimums together can go over 100%. Averaging over all enemies makes
+        /// an item equally likely wherever it is placed, and keeps the base game's mix of stack sizes.
+        /// </remarks>
+        public static Dictionary<int, float> GetAverageDropChances(IEnumerable<ItemLocation> itemLocs)
+        {
+            // Weighted sum of chances for each quantity, and the total weight across all drop tables
+            Dictionary<int, double> weightedChances = new();
+            double totalWeight = 0;
+            foreach (ItemLocation itemLoc in itemLocs.Where(il => il.Scope.Type == ScopeType.Model))
+            {
+                foreach (Location loc in itemLoc.Locs.Where(k => k.Type == LocationType.Lot))
+                {
+                    // Slots with no points (chance 0, or NaN when the whole table has no points) never drop,
+                    // so they are unused entries rather than enemies that drop the item. Leave them out of the average.
+                    if (float.IsNaN(loc.Chance) || loc.Chance == 0)
+                    {
+                        continue;
+                    }
+                    if (loc.Chance < 0 || loc.Chance > 1)
+                    {
+                        throw new Exception($"Drop chance {loc.Chance} for {loc} is not a valid probability");
+                    }
+                    // A drop table shared by more placed enemies is met more often, so it counts for more.
+                    // This gives the rate per enemy killed rather than per table.
+                    int weight = Math.Max(1, loc.Entities.Count);
+                    totalWeight += weight;
+                    weightedChances[loc.Quantity] = weightedChances.GetValueOrDefault(loc.Quantity) + weight * loc.Chance;
+                }
+            }
+            if (totalWeight == 0)
+            {
+                return new Dictionary<int, float>();
+            }
+            return weightedChances.ToDictionary(e => e.Key, e => (float)(e.Value / totalWeight));
+        }
+
+        /// <summary>
+        /// Returns a copy of a drop table with every chance multiplied by the given factor.
+        /// </summary>
+        public static Dictionary<int, float> ScaleDropChances(Dictionary<int, float> chances, float factor)
+        {
+            if (!(factor > 0 && factor <= 1))
+            {
+                throw new ArgumentOutOfRangeException(nameof(factor), factor, "Drop chance scale must be in (0, 1]");
+            }
+            return chances.ToDictionary(e => e.Key, e => e.Value * factor);
+        }
+
         public LotCells ProcessModelLot(LotCells lotCells, ItemKey key, Dictionary<int, float> sourceChances, bool print)
         {
             lotCells = lotCells.DeepCopy();

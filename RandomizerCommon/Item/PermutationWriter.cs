@@ -134,10 +134,22 @@ namespace RandomizerCommon
             for (int i = 0; i < 30; i++) Console.WriteLine();
 #endif
 
+            // In Sekiro, an item moved to a new enemy uses its average rate across all enemies in the base game,
+            // rather than the rate from the one enemy type it came from. Otherwise a high rate from a rare enemy
+            // can land on a common one. Items which never dropped from enemies have no entry here.
+            Dictionary<ItemKey, Dictionary<int, float>> averageDropChances = new();
             // Gather all potential prices to select from
             // TODO: More model stuff for Sekiro
             if (game.Sekiro)
             {
+                foreach (KeyValuePair<ItemKey, ItemLocations> entry in data.Items)
+                {
+                    Dictionary<int, float> chances = ItemLocEditor.GetAverageDropChances(entry.Value.Locations.Values);
+                    if (chances.Count > 0)
+                    {
+                        averageDropChances[entry.Key] = chances;
+                    }
+                }
                 foreach (KeyValuePair<ItemKey, ItemLocations> entry in data.Items)
                 {
                     ItemKey item = entry.Key;
@@ -591,6 +603,14 @@ namespace RandomizerCommon
                     }
                     // Event flag - it just so happens that most of the time, we can use the scope to find the one event flag to use - scripts don't specially care about one vs the other.
                     int eventFlag = targetLocation.Scope.EventID;
+                    // In the base game each enemy drop target held one item. When leftover items are put in the
+                    // same target, each one goes in its own chained drop table, and the game rolls every table
+                    // separately. In Sekiro, share the original drop rate between them so the enemy does not drop more often.
+                    float dropScale = game.Sekiro && targetLocation.Scope.Type == ScopeType.Model && sourceKeys.Count > 1
+                        ? 1f / sourceKeys.Count
+                        : 1f;
+                    Dictionary<int, float> chooseScaledDropChances(ItemKey key) =>
+                        ItemLocEditor.ScaleDropChances(chooseDropChances(key), dropScale);
                     foreach (ItemLocKey sourceKey in sourceKeys)
                     {
                         ItemKey item = sourceKey.Item;
@@ -691,18 +711,27 @@ namespace RandomizerCommon
                                         lotShop.Item = game.DS3 ? game.ItemForName("Ember") : game.ItemForName("Rune Arc");
                                         // sourceShop["EquipId"] = 500;
                                     }
-                                    lotCells = locEditor.ShopToItemLot(lotShop, item, chooseDropChances, writeSwitch);
+                                    lotCells = locEditor.ShopToItemLot(lotShop, item, chooseScaledDropChances, writeSwitch);
                                 }
                                 else if (targetLocation.Scope.Type == ScopeType.Model)
                                 {
                                     if (originalShop)
                                     {
-                                        lotCells = locEditor.ShopToItemLot(shopSource, item, chooseDropChances, writeSwitch);
+                                        lotCells = locEditor.ShopToItemLot(shopSource, item, chooseScaledDropChances, writeSwitch);
                                     }
                                     else
                                     {
-                                        Dictionary<int, float> chances = locEditor.GetDropChances(item, data.GetItemLoc(sourceKey));
-                                        if (chances.Count == 0) chances = defaultChances;
+                                        Dictionary<int, float> chances;
+                                        if (game.Sekiro)
+                                        {
+                                            chances = averageDropChances.GetValueOrDefault(item, defaultChances);
+                                        }
+                                        else
+                                        {
+                                            chances = locEditor.GetDropChances(item, data.GetItemLoc(sourceKey));
+                                            if (chances.Count == 0) chances = defaultChances;
+                                        }
+                                        chances = ItemLocEditor.ScaleDropChances(chances, dropScale);
                                         lotCells = locEditor.ProcessModelLot(lotCells, item, chances, printChances && writeSwitch);
                                         printChances = false;
                                     }
