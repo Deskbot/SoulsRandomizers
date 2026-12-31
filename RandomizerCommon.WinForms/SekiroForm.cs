@@ -307,6 +307,8 @@ namespace RandomizerCommon
             Dictionary<Control, bool> toEnable = new Dictionary<Control, bool>();
             MassEnable(toEnable, this, "item", "itemGroup");
             MassEnable(toEnable, this, "enemy", "enemyGroup");
+            // Old Dragons are only replaced when both bosses and regular enemies are randomized
+            toEnable[norandom_olddragons] = options["enemy"] && options["bosses"] && options["enemies"];
             // Individual updates
             void setCheck(CheckBox check, bool enabled, bool defaultState, bool disabledState, string overrideDisable)
             {
