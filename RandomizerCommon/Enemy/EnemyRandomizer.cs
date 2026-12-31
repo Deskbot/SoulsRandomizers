@@ -896,6 +896,11 @@ namespace RandomizerCommon
                     {
                         info.Class = EnemyClass.Miniboss;
                     }
+                    // This excludes crickets both as targets and as sources, so they only appear in their original locations.
+                    if (opt["norandom_crickets"] && info.ModelID == "c1211")
+                    {
+                        info.Class = EnemyClass.None;
+                    }
                 }
                 else
                 {
