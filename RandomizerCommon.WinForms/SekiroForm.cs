@@ -333,6 +333,9 @@ namespace RandomizerCommon
             setCheck(splitskills, !options["norandom_skills"], false, false, "item");
             setCheck(headlessignore, !(options["enemy"] && options["headlessmove"]), true /* ? */, false, "item");
             setCheck(phasebuff, options["phases"], true, false, "enemy");
+            // When these become available, keep their current state, so that loading an options string doesn't untick them
+            // Old Dragons are only replaced when both bosses and regular enemies are randomized
+            setCheck(norandom_olddragons, options["enemy"] && options["bosses"] && options["enemies"], norandom_olddragons.Checked, false, null);
 
             // Manage enemy/item/skill interaction separately
             bool enemyItemEligible = options["enemy"] && options["item"] && !options["norandom_skills"] && options["skillprogression"];
