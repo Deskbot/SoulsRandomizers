@@ -252,9 +252,9 @@
             // norandom_olddragons
             // 
             this.norandom_olddragons.AutoSize = true;
-            this.norandom_olddragons.Location = new System.Drawing.Point(190, 21);
+            this.norandom_olddragons.Location = new System.Drawing.Point(200, 176);
             this.norandom_olddragons.Name = "norandom_olddragons";
-            this.norandom_olddragons.Size = new System.Drawing.Size(208, 20);
+            this.norandom_olddragons.Size = new System.Drawing.Size(205, 20);
             this.norandom_olddragons.TabIndex = 8;
             this.norandom_olddragons.Text = "Don\'t randomize Old Dragons";
             this.norandom_olddragons.UseVisualStyleBackColor = true;

@@ -309,6 +309,8 @@ namespace RandomizerCommon
             MassEnable(toEnable, this, "enemy", "enemyGroup");
             // Crickets are regular enemies, so this has no effect unless those are randomized
             toEnable[norandom_crickets] = options["enemy"] && options["enemies"];
+            // Old Dragons are only replaced when both bosses and regular enemies are randomized
+            toEnable[norandom_olddragons] = options["enemy"] && options["bosses"] && options["enemies"];
             // Individual updates
             void setCheck(CheckBox check, bool enabled, bool defaultState, bool disabledState, string overrideDisable)
             {
