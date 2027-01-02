@@ -206,9 +206,9 @@
             this.norandom_crickets.AutoSize = true;
             this.norandom_crickets.Location = new System.Drawing.Point(22, 176);
             this.norandom_crickets.Name = "norandom_crickets";
-            this.norandom_crickets.Size = new System.Drawing.Size(176, 20);
+            this.norandom_crickets.Size = new System.Drawing.Size(157, 20);
             this.norandom_crickets.TabIndex = 7;
-            this.norandom_crickets.Text = "Don\'t randomize crickets";
+            this.norandom_crickets.Text = "Not including crickets";
             this.norandom_crickets.UseVisualStyleBackColor = true;
             this.norandom_crickets.CheckedChanged += new System.EventHandler(this.option_CheckedChanged);
             // 
@@ -252,11 +252,11 @@
             // norandom_olddragons
             // 
             this.norandom_olddragons.AutoSize = true;
-            this.norandom_olddragons.Location = new System.Drawing.Point(200, 176);
+            this.norandom_olddragons.Location = new System.Drawing.Point(185, 176);
             this.norandom_olddragons.Name = "norandom_olddragons";
-            this.norandom_olddragons.Size = new System.Drawing.Size(205, 20);
+            this.norandom_olddragons.Size = new System.Drawing.Size(186, 20);
             this.norandom_olddragons.TabIndex = 8;
-            this.norandom_olddragons.Text = "Don\'t randomize Old Dragons";
+            this.norandom_olddragons.Text = "Not including Old Dragons";
             this.norandom_olddragons.UseVisualStyleBackColor = true;
             this.norandom_olddragons.CheckedChanged += new System.EventHandler(this.option_CheckedChanged);
             // 
