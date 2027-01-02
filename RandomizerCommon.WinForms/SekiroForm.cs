@@ -307,10 +307,6 @@ namespace RandomizerCommon
             Dictionary<Control, bool> toEnable = new Dictionary<Control, bool>();
             MassEnable(toEnable, this, "item", "itemGroup");
             MassEnable(toEnable, this, "enemy", "enemyGroup");
-            // Crickets are regular enemies, so this has no effect unless those are randomized
-            toEnable[norandom_crickets] = options["enemy"] && options["enemies"];
-            // Old Dragons are only replaced when both bosses and regular enemies are randomized
-            toEnable[norandom_olddragons] = options["enemy"] && options["bosses"] && options["enemies"];
             // Individual updates
             void setCheck(CheckBox check, bool enabled, bool defaultState, bool disabledState, string overrideDisable)
             {
@@ -337,6 +333,11 @@ namespace RandomizerCommon
             setCheck(splitskills, !options["norandom_skills"], false, false, "item");
             setCheck(headlessignore, !(options["enemy"] && options["headlessmove"]), true /* ? */, false, "item");
             setCheck(phasebuff, options["phases"], true, false, "enemy");
+            // When these become available, keep their current state, so that loading an options string doesn't untick them
+            // Crickets are regular enemies, so this has no effect unless those are randomized
+            setCheck(norandom_crickets, options["enemy"] && options["enemies"], norandom_crickets.Checked, false, null);
+            // Old Dragons are only replaced when both bosses and regular enemies are randomized
+            setCheck(norandom_olddragons, options["enemy"] && options["bosses"] && options["enemies"], norandom_olddragons.Checked, false, null);
 
             // Manage enemy/item/skill interaction separately
             bool enemyItemEligible = options["enemy"] && options["item"] && !options["norandom_skills"] && options["skillprogression"];
