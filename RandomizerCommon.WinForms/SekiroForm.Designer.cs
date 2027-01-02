@@ -143,7 +143,7 @@
             this.groupBox1.Controls.Add(this.norandom_olddragons);
             this.groupBox1.Location = new System.Drawing.Point(5, 24);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(411, 188);
+            this.groupBox1.Size = new System.Drawing.Size(411, 202);
             this.groupBox1.TabIndex = 1;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Randomness";
@@ -204,9 +204,9 @@
             // norandom_crickets
             // 
             this.norandom_crickets.AutoSize = true;
-            this.norandom_crickets.Location = new System.Drawing.Point(208, 138);
+            this.norandom_crickets.Location = new System.Drawing.Point(22, 176);
             this.norandom_crickets.Name = "norandom_crickets";
-            this.norandom_crickets.Size = new System.Drawing.Size(190, 20);
+            this.norandom_crickets.Size = new System.Drawing.Size(176, 20);
             this.norandom_crickets.TabIndex = 7;
             this.norandom_crickets.Text = "Don\'t randomize crickets";
             this.norandom_crickets.UseVisualStyleBackColor = true;
@@ -319,7 +319,7 @@
             this.groupBox3.Controls.Add(this.earlyreq);
             this.groupBox3.Controls.Add(this.phasebuff);
             this.groupBox3.Controls.Add(this.phases);
-            this.groupBox3.Location = new System.Drawing.Point(5, 218);
+            this.groupBox3.Location = new System.Drawing.Point(5, 232);
             this.groupBox3.Name = "groupBox3";
             this.groupBox3.Size = new System.Drawing.Size(411, 168);
             this.groupBox3.TabIndex = 2;
@@ -466,7 +466,7 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(35, 597);
+            this.label1.Location = new System.Drawing.Point(35, 611);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(350, 26);
             this.label1.TabIndex = 15;
@@ -646,7 +646,7 @@
             this.enemyGroup.Controls.Add(this.groupBox3);
             this.enemyGroup.Location = new System.Drawing.Point(12, 178);
             this.enemyGroup.Name = "enemyGroup";
-            this.enemyGroup.Size = new System.Drawing.Size(423, 394);
+            this.enemyGroup.Size = new System.Drawing.Size(423, 408);
             this.enemyGroup.TabIndex = 0;
             this.enemyGroup.TabStop = false;
             // 
@@ -1032,7 +1032,7 @@
             // 
             this.enemytoitem.AutoSize = true;
             this.enemytoitem.Checked = true;
-            this.enemytoitem.Location = new System.Drawing.Point(17, 578);
+            this.enemytoitem.Location = new System.Drawing.Point(17, 592);
             this.enemytoitem.Name = "enemytoitem";
             this.enemytoitem.Size = new System.Drawing.Size(421, 20);
             this.enemytoitem.TabIndex = 11;
@@ -1044,7 +1044,7 @@
             // defaultAllowReroll
             // 
             this.defaultAllowReroll.AutoSize = true;
-            this.defaultAllowReroll.Location = new System.Drawing.Point(17, 624);
+            this.defaultAllowReroll.Location = new System.Drawing.Point(17, 638);
             this.defaultAllowReroll.Name = "defaultAllowReroll";
             this.defaultAllowReroll.Size = new System.Drawing.Size(315, 20);
             this.defaultAllowReroll.TabIndex = 12;
@@ -1057,7 +1057,7 @@
             // 
             this.label12.AutoSize = true;
             this.label12.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label12.Location = new System.Drawing.Point(34, 643);
+            this.label12.Location = new System.Drawing.Point(34, 657);
             this.label12.Name = "label12";
             this.label12.Size = new System.Drawing.Size(280, 13);
             this.label12.TabIndex = 44;
