@@ -307,6 +307,8 @@ namespace RandomizerCommon
             Dictionary<Control, bool> toEnable = new Dictionary<Control, bool>();
             MassEnable(toEnable, this, "item", "itemGroup");
             MassEnable(toEnable, this, "enemy", "enemyGroup");
+            // Crickets are regular enemies, so this has no effect unless those are randomized
+            toEnable[norandom_crickets] = options["enemy"] && options["enemies"];
             // Individual updates
             void setCheck(CheckBox check, bool enabled, bool defaultState, bool disabledState, string overrideDisable)
             {
